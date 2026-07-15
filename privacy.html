@@ -3,66 +3,88 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Privacy Policy | Better Minds Therapy & Wellness</title>
+<title>Privacy Policy | Better Minds Therapy &amp; Wellness</title>
 <meta name="description" content="Privacy Policy and Notice of Privacy Practices for Better Minds Therapy & Wellness.">
 <meta name="robots" content="noindex">
-<meta name="theme-color" content="#12203c">
+<meta name="theme-color" content="#14161A">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root{
-    --navy:#16264a;--navy-deep:#0f1b34;--gold:#c9a227;--gold-soft:#e6cf80;
-    --sage:#4f7161;--sage-deep:#39543f;--cream:#f8f6f0;--cream-deep:#efeadf;
-    --ink:#1e2530;--ink-soft:#54606f;--line:rgba(22,38,74,0.10);--white:#fff;
+    --paper:#FAF9F6;--paper-2:#EFEDE7;--paper-3:#E4E1DA;
+    --ink:#14161A;--ink-2:#2A2D33;--rule:#D6D3CC;--rule-soft:#E4E1DA;
+    --slate:#565B66;--slate-soft:#8F8B83;--red:#A32D22;--red-deep:#8A2418;--red-soft:#E0A79E;--white:#fff;
+    --radius:3px;
   }
   *{box-sizing:border-box;}
-  html{scroll-behavior:smooth;}
-  body{margin:0;font-family:'Inter',system-ui,sans-serif;color:var(--ink);background:var(--cream);line-height:1.7;-webkit-font-smoothing:antialiased;}
-  h1,h2,h3{font-family:'Fraunces',Georgia,serif;color:var(--navy);letter-spacing:-0.015em;line-height:1.2;}
-  a{color:var(--sage-deep);}
+  html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;}
+  body{margin:0;font-family:'Public Sans',system-ui,-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);background:var(--paper);line-height:1.7;font-size:1rem;-webkit-font-smoothing:antialiased;}
+  h1,h2,h3{font-family:'Zilla Slab',Georgia,serif;font-weight:600;letter-spacing:-0.01em;color:var(--ink);line-height:1.18;}
+  a{color:var(--red-deep);}
+  p{margin:0 0 16px;}
   .container{max-width:820px;margin:0 auto;padding:0 24px;}
+  @media (max-width:560px){.container{padding:0 18px;}}
 
-  header{position:sticky;top:0;z-index:50;background:rgba(248,246,240,0.9);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);}
-  nav{display:flex;align-items:center;justify-content:space-between;max-width:1160px;margin:0 auto;padding:14px 24px;}
-  .brand{display:flex;align-items:center;gap:11px;font-family:'Fraunces',serif;font-weight:600;font-size:1.12rem;color:var(--navy);text-decoration:none;}
-  .brand .mark{width:38px;height:38px;}
-  .brand small{display:block;font-family:'Inter',sans-serif;font-size:0.66rem;font-weight:600;letter-spacing:0.14em;text-transform:uppercase;color:var(--sage-deep);margin-top:1px;}
-  .back{font-size:0.9rem;font-weight:600;color:var(--navy);text-decoration:none;display:inline-flex;align-items:center;gap:7px;}
-  .back svg{width:16px;height:16px;}
+  /* mono field label */
+  .label{font-family:'IBM Plex Mono',ui-monospace,monospace;font-size:0.68rem;letter-spacing:0.14em;text-transform:uppercase;color:var(--red);font-weight:500;display:inline-block;margin:0 0 14px;}
 
-  .hero-p{background:linear-gradient(180deg,var(--cream) 0%,var(--cream-deep) 100%);padding:56px 0 40px;border-bottom:1px solid var(--line);}
-  .hero-p .eyebrow{text-transform:uppercase;letter-spacing:0.16em;font-size:0.74rem;font-weight:700;color:var(--sage-deep);margin-bottom:14px;}
-  .hero-p h1{font-size:clamp(2rem,1.6rem+2vw,2.8rem);margin:0 0 12px;}
-  .hero-p .updated{color:var(--ink-soft);font-size:0.9rem;margin:0;}
+  /* header masthead — matches main site */
+  header{position:sticky;top:0;z-index:50;background:var(--ink);color:var(--paper);border-bottom:1px solid rgba(255,255,255,0.08);}
+  nav{display:flex;align-items:center;justify-content:space-between;max-width:1120px;margin:0 auto;padding:12px 24px;gap:18px;}
+  @media (max-width:560px){nav{padding:12px 18px;}}
+  .brand{display:flex;align-items:center;gap:11px;color:var(--paper);text-decoration:none;}
+  .brand .mark{width:34px;height:34px;flex-shrink:0;}
+  .brand .brand-name{font-family:'Zilla Slab',serif;font-weight:600;font-size:1.08rem;line-height:1;color:var(--paper);}
+  .brand small{display:block;font-family:'IBM Plex Mono',monospace;font-size:0.6rem;font-weight:400;letter-spacing:0.16em;text-transform:uppercase;color:var(--red-soft);margin-top:4px;}
+  .back{font-family:'IBM Plex Mono',monospace;font-size:0.76rem;letter-spacing:0.04em;text-transform:uppercase;color:rgba(255,255,255,0.82);text-decoration:none;display:inline-flex;align-items:center;gap:8px;transition:color .2s ease;}
+  .back:hover{color:var(--paper);}
+  .back svg{width:15px;height:15px;}
 
-  main{padding:48px 0 20px;}
-  main h2{font-size:1.4rem;margin:40px 0 12px;}
-  main h2:first-child{margin-top:0;}
+  /* hero */
+  .hero-p{background:var(--paper-2);padding:56px 0 42px;border-bottom:1px solid var(--rule);}
+  .hero-p h1{font-size:clamp(2rem,1.6rem+2vw,2.9rem);margin:0 0 12px;text-wrap:balance;}
+  .hero-p .updated{color:var(--slate);font-family:'IBM Plex Mono',monospace;font-size:0.8rem;letter-spacing:0.03em;margin:0;}
+
+  main{padding:48px 0 24px;}
+  main h2{font-size:1.4rem;margin:44px 0 12px;}
+  main h2:first-of-type{margin-top:0;}
+  main h2 .n{font-family:'IBM Plex Mono',monospace;font-size:0.8rem;color:var(--red);font-weight:500;margin-right:10px;letter-spacing:0.02em;}
   main p{margin:0 0 16px;color:var(--ink);}
   main ul{margin:0 0 16px;padding-left:22px;color:var(--ink);}
   main li{margin-bottom:8px;}
-  .callout{background:var(--white);border:1px solid var(--line);border-left:3px solid var(--gold);border-radius:12px;padding:20px 24px;margin:0 0 24px;}
-  .callout strong{color:var(--navy);}
-  .toc{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:22px 26px;margin:0 0 40px;}
-  .toc h3{font-size:0.8rem;text-transform:uppercase;letter-spacing:0.1em;color:var(--sage-deep);margin:0 0 12px;font-family:'Inter',sans-serif;}
-  .toc ol{margin:0;padding-left:20px;columns:2;column-gap:32px;font-size:0.92rem;}
-  .toc li{margin-bottom:7px;}
+  main li::marker{color:var(--red);}
+  main a{text-decoration:underline;}
+
+  .toc{background:var(--paper-2);border:1px solid var(--rule);border-radius:var(--radius);padding:22px 26px;margin:0 0 44px;}
+  .toc h3{font-family:'IBM Plex Mono',monospace;font-size:0.68rem;font-weight:500;text-transform:uppercase;letter-spacing:0.12em;color:var(--red);margin:0 0 14px;}
+  .toc ol{margin:0;padding-left:20px;columns:2;column-gap:32px;font-size:0.94rem;}
+  .toc li{margin-bottom:8px;}
+  .toc a{color:var(--ink);text-decoration:none;}
+  .toc a:hover{color:var(--red-deep);text-decoration:underline;}
   @media (max-width:560px){.toc ol{columns:1;}}
 
-  footer{background:var(--navy-deep);color:rgba(255,255,255,0.6);padding:36px 0;font-size:0.85rem;margin-top:40px;}
-  footer .container{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;max-width:1160px;}
+  .contact-block{background:var(--paper-2);border:1px solid var(--rule);border-left:3px solid var(--red);border-radius:var(--radius);padding:20px 24px;margin:8px 0 20px;}
+  .contact-block b{color:var(--ink);}
+  .contact-block a{color:var(--ink);}
+
+  footer{background:var(--ink);color:rgba(255,255,255,0.55);padding:34px 0;font-size:0.85rem;margin-top:44px;border-top:1px solid rgba(255,255,255,0.1);}
+  footer .container{display:flex;justify-content:space-between;gap:14px;flex-wrap:wrap;align-items:center;max-width:1120px;}
   footer a{color:rgba(255,255,255,0.7);}
-  a:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:4px;}
+  a:focus-visible{outline:2px solid var(--red);outline-offset:3px;border-radius:var(--radius);}
 </style>
 </head>
 <body>
 
 <header>
   <nav>
-    <a href="index.html" class="brand">
-      <svg class="mark" viewBox="0 0 60 60" fill="none" aria-hidden="true"><circle cx="30" cy="30" r="28.5" stroke="#c9a227" stroke-width="1.6"/><path d="M30 43 C30 43 17 34.5 17 23.5 C17 17.5 22 13.5 30 18 C38 13.5 43 17.5 43 23.5 C43 34.5 30 43 30 43 Z" fill="#4f7161" opacity="0.9"/><line x1="30" y1="18" x2="30" y2="40.5" stroke="#f8f6f0" stroke-width="1.4"/></svg>
-      <span style="line-height:1.05;">Better Minds<small>Therapy &amp; Wellness</small></span>
+    <a href="index.html" class="brand" aria-label="Better Minds Therapy and Wellness home">
+      <svg class="mark" viewBox="0 0 60 60" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <circle cx="30" cy="30" r="28.5" stroke="#A32D22" stroke-width="1.6"/>
+        <path d="M30 43 C30 43 17 34.5 17 23.5 C17 17.5 22 13.5 30 18 C38 13.5 43 17.5 43 23.5 C43 34.5 30 43 30 43 Z" fill="#A32D22" opacity="0.9"/>
+        <line x1="30" y1="18" x2="30" y2="40.5" stroke="#FAF9F6" stroke-width="1.4"/>
+      </svg>
+      <span><span class="brand-name">Better Minds</span><small>Therapy &amp; Wellness</small></span>
     </a>
     <a href="index.html" class="back"><svg viewBox="0 0 24 24" fill="none"><path d="M19 12H5M11 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg> Back to site</a>
   </nav>
@@ -70,7 +92,7 @@
 
 <section class="hero-p">
   <div class="container">
-    <div class="eyebrow">Legal</div>
+    <span class="label">Legal</span>
     <h1>Privacy Policy &amp; Notice of Privacy Practices</h1>
     <p class="updated">Last updated: July 2026</p>
   </div>
@@ -78,10 +100,6 @@
 
 <main>
   <div class="container">
-
-    <div class="callout">
-      <p style="margin:0;"><strong>Please note:</strong> This policy is provided for general information and transparency. It is not legal advice. Before publishing, have it reviewed by a healthcare attorney or compliance professional to confirm it reflects your specific practices and meets HIPAA and Florida requirements.</p>
-    </div>
 
     <div class="toc">
       <h3>On this page</h3>
@@ -101,10 +119,10 @@
       </ol>
     </div>
 
-    <h2 id="intro">1. Who we are</h2>
+    <h2 id="intro"><span class="n">01</span>Who we are</h2>
     <p>Better Minds Therapy &amp; Wellness LLC (&ldquo;Better Minds,&rdquo; &ldquo;we,&rdquo; &ldquo;us,&rdquo; or &ldquo;our&rdquo;) is a telehealth psychiatric practice serving patients in Florida, founded by Stephanie Alvarez, MSN, ARNP, PMHNP-BC. This policy explains how we handle information collected through this website and, separately, how we protect the health information of our patients.</p>
 
-    <h2 id="collect">2. Information we collect</h2>
+    <h2 id="collect"><span class="n">02</span>Information we collect</h2>
     <p>Through this website, we may collect:</p>
     <ul>
       <li><strong>Information you provide</strong> &mdash; such as your name and email address when you subscribe to our newsletter, or the contents of any email or message you send us.</li>
@@ -112,15 +130,15 @@
     </ul>
     <p>Appointment booking, intake forms, and clinical information are handled through our scheduling and clinical partners (see Section 5), not collected directly on this website.</p>
 
-    <h2 id="use">3. How we use information</h2>
+    <h2 id="use"><span class="n">03</span>How we use information</h2>
     <p>We use the information above to respond to your inquiries, send the newsletter you requested, coordinate care, improve the website, and meet our legal and professional obligations. We do not sell your personal information.</p>
 
-    <h2 id="phi">4. Protected health information (HIPAA)</h2>
+    <h2 id="phi"><span class="n">04</span>Protected health information (HIPAA)</h2>
     <p>As a healthcare provider, we are required by the Health Insurance Portability and Accountability Act (HIPAA) to protect the privacy of your protected health information (PHI) and to provide you with a Notice of Privacy Practices describing how PHI may be used and disclosed.</p>
     <p>We use and disclose PHI for treatment, payment, and healthcare operations &mdash; for example, communicating with a pharmacy about a prescription, billing your insurer, or coordinating with another provider on your care team (with your consent where required). We disclose PHI without authorization only where permitted or required by law. Otherwise, we obtain your written authorization before using or disclosing your PHI.</p>
     <p>You have rights over your PHI, including the right to access and request a copy of your records, request corrections, request restrictions on certain disclosures, and receive an accounting of certain disclosures. To exercise these rights, contact us using the information in Section 12.</p>
 
-    <h2 id="share">5. Third-party services</h2>
+    <h2 id="share"><span class="n">05</span>Third-party services</h2>
     <p>We rely on trusted third-party platforms to operate the practice. Each maintains its own privacy and security practices, and clinical partners operate under HIPAA business associate agreements where applicable:</p>
     <ul>
       <li><strong>Headway</strong> &mdash; scheduling, intake forms, insurance billing, and payments.</li>
@@ -130,32 +148,32 @@
     </ul>
     <p>We encourage you to review the privacy policies of these services for details on how they handle your information.</p>
 
-    <h2 id="cookies">6. Cookies &amp; analytics</h2>
+    <h2 id="cookies"><span class="n">06</span>Cookies &amp; analytics</h2>
     <p>This website may use cookies or similar technologies to support basic functionality and, if analytics are enabled, to understand aggregate site usage. You can control cookies through your browser settings. We do not use website cookies to identify you as a patient.</p>
 
-    <h2 id="email">7. Email &amp; the newsletter</h2>
+    <h2 id="email"><span class="n">07</span>Email &amp; the newsletter</h2>
     <p>If you subscribe to our newsletter, we use your name and email address only to send the content you requested. Every email includes an unsubscribe link, and you may opt out at any time. Please do not include sensitive health information in newsletter signups or general email, as standard email is not a secure channel.</p>
 
-    <h2 id="security">8. How we protect information</h2>
+    <h2 id="security"><span class="n">08</span>How we protect information</h2>
     <p>We use reasonable administrative, technical, and physical safeguards to protect the information in our care, and our clinical partners use secure, HIPAA-compliant platforms for scheduling and telehealth visits. No method of transmission over the internet is completely secure, however, and we cannot guarantee absolute security.</p>
 
-    <h2 id="rights">9. Your rights</h2>
+    <h2 id="rights"><span class="n">09</span>Your rights</h2>
     <p>Depending on your situation and applicable law, you may have the right to access, correct, or request deletion of certain personal information, to opt out of marketing emails, and to exercise the HIPAA rights described in Section 4. Contact us to make a request.</p>
 
-    <h2 id="minors">10. Minors</h2>
+    <h2 id="minors"><span class="n">10</span>Minors</h2>
     <p>We provide clinical care to adolescents ages 13 and older with appropriate consent from a parent or legal guardian. This website is not directed to children under 13, and we do not knowingly collect personal information from children under 13 through the website.</p>
 
-    <h2 id="changes">11. Changes to this policy</h2>
+    <h2 id="changes"><span class="n">11</span>Changes to this policy</h2>
     <p>We may update this policy from time to time. When we do, we will revise the &ldquo;Last updated&rdquo; date above. Material changes will be reflected on this page.</p>
 
-    <h2 id="contact">12. Contact us</h2>
+    <h2 id="contact"><span class="n">12</span>Contact us</h2>
     <p>Questions about this policy, or wish to exercise your privacy rights? Reach us at:</p>
-    <p>
+    <div class="contact-block">
       <strong>Better Minds Therapy &amp; Wellness LLC</strong><br>
       Email: <a href="mailto:bettermindstherapyandwellness@gmail.com">bettermindstherapyandwellness@gmail.com</a><br>
       Phone: <a href="tel:7863805836">786-380-5836</a>
-    </p>
-    <p style="color:var(--ink-soft);font-size:0.9rem;">If you believe your privacy rights have been violated, you may file a complaint with us or with the U.S. Department of Health and Human Services, Office for Civil Rights. We will not retaliate against you for filing a complaint.</p>
+    </div>
+    <p style="color:var(--slate);font-size:0.9rem;">If you believe your privacy rights have been violated, you may file a complaint with us or with the U.S. Department of Health and Human Services, Office for Civil Rights. We will not retaliate against you for filing a complaint.</p>
 
   </div>
 </main>

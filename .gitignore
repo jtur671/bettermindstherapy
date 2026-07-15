@@ -1,0 +1,4 @@
+# Local-only billing docs — never commit or deploy these
+Better-Minds-invoice.pdf
+*-invoice.pdf
+invoice.html
