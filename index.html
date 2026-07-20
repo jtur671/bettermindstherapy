@@ -291,6 +291,9 @@
   }
   .review-card figcaption b{color:var(--slate);font-weight:600;}
   .reviews-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;}
+  .review-ask{margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:0.72rem;letter-spacing:0.04em;color:var(--slate);}
+  .review-ask a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;}
+  .review-ask a:hover{color:var(--red);}
 
   /* ---------- PHILOSOPHY : signed chart note ---------- */
   .philosophy{background:var(--ink);color:var(--paper);}
@@ -715,10 +718,19 @@
     <div class="reviews-cta reveal">
       <!-- WebMD profile: 5.0 from 20 ratings, and bookings started here are not billed
            as Zocdoc marketplace referrals. Prefer this over the Zocdoc /doctor/ profile. -->
-      <a href="https://doctor.webmd.com/doctor/stephanie-alvarez-c5f31de7-a77f-4622-914b-fb49b6300fb9-overview" target="_blank" rel="noopener" class="btn btn-ink">Read all 20 verified reviews on WebMD
+      <a href="https://doctor.webmd.com/doctor/stephanie-alvarez-c5f31de7-a77f-4622-914b-fb49b6300fb9-overview" target="_blank" rel="noopener" class="btn btn-ink">Read all 20 on WebMD
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <!-- Canonical Google listing, derived from Maps feature ID
+           0xa6aec29e4eaf5883:0x2e9e263047fd8937 and confirmed to resolve. -->
+      <a href="https://www.google.com/maps?cid=3359164360873052471" target="_blank" rel="noopener" class="btn btn-line">Read 7 on Google
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
     </div>
+    <!-- Aimed at existing patients, kept as a text link so it does not compete with the
+         two read buttons above, which serve prospective patients. Swap the href for the
+         g.page/r/<id>/review short link when available — it opens the review box directly. -->
+    <p class="review-ask reveal">Been seen at Better Minds? <a href="https://www.google.com/maps?cid=3359164360873052471" target="_blank" rel="noopener">Leave a review on Google</a></p>
   </div>
 </section>
 
