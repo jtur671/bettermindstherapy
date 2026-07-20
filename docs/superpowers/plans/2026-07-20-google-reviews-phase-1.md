@@ -139,12 +139,17 @@ standalone 'Verified source' tile into the two count tiles."
 
 ```bash
 test "$(grep -c 'maps?cid=3359164360873052471' index.html)" = "2" \
-  && test "$(grep -c 'class="review-ask"' index.html)" = "1" \
+  && test "$(grep -c 'class="review-ask' index.html)" = "1" \
   && test "$(grep -c '\.review-ask{' index.html)" = "1" \
   && echo PASS || echo FAIL
 ```
 
 The count of `2` is deliberate: one occurrence in the read button, one in the review-ask link.
+
+Note the unterminated `class="review-ask` pattern. The element ships as
+`class="review-ask reveal"` — `reveal` drives the scroll fade-in that every other element
+on the page uses — so a pattern closing the quote would never match. Do not drop `reveal`
+from the markup to satisfy a stricter pattern; that would break the animation.
 
 - [ ] **Step 2: Run it to verify it fails**
 
