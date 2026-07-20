@@ -51,11 +51,15 @@ Note that `file://` URLs are blocked by the browser extension — the local serv
 - [ ] **Step 1: Write the failing assertion**
 
 ```bash
-test "$(grep -c '27 verified reviews' index.html)" = "1" \
-  && test "$(grep -c 'rp-mlabel">Google reviews' index.html)" = "1" \
-  && test "$(grep -c 'rp-mlabel">WebMD reviews' index.html)" = "1" \
+test "$(grep -c '27 reviews across WebMD and Google' index.html)" = "1" \
+  && test "$(grep -c 'rp-mval">20</span><span class="rp-mlabel">WebMD reviews' index.html)" = "1" \
+  && test "$(grep -c 'rp-mval">7</span><span class="rp-mlabel">Google reviews' index.html)" = "1" \
   && echo PASS || echo FAIL
 ```
+
+Each pattern pins the count *and* its label together in one match, so a drifted
+numeral (e.g. `25` shipping under a `WebMD reviews` label) fails the assertion
+instead of silently passing a label-only check.
 
 - [ ] **Step 2: Run it to verify it fails**
 
@@ -109,7 +113,7 @@ The `class="rp-metric"` pattern is deliberate — a bare `rp-metric` also matche
 
 - [ ] **Step 5: Visual check**
 
-Start the local server, open `http://localhost:8899/index.html#reviews`, scroll to the reviews section. Confirm: headline reads `5.0` / `27 VERIFIED REVIEWS`, five filled stars, three tiles reading `20 WEBMD REVIEWS`, `7 GOOGLE REVIEWS`, `100% ANSWERED MY QUESTIONS`. Narrow the window below 560px and confirm the tiles wrap below the score with a top border rather than overflowing.
+Start the local server, open `http://localhost:8899/index.html#reviews`, scroll to the reviews section. Confirm: headline reads `5.0` / `27 REVIEWS ACROSS WEBMD AND GOOGLE`, five filled stars, three tiles reading `20 WEBMD REVIEWS`, `7 GOOGLE REVIEWS`, `100% WEBMD: ANSWERED MY QUESTIONS`. Narrow the window below 560px and confirm the tiles wrap below the score with a top border rather than overflowing.
 
 - [ ] **Step 6: Commit**
 
