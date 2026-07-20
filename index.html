@@ -259,7 +259,8 @@
   .rp-right{display:flex;flex-direction:column;gap:6px;}
   .starbar{position:relative;display:inline-block;font-size:1.05rem;letter-spacing:3px;line-height:1;}
   .starbar .base{color:var(--rule-soft);}
-  .starbar .fill{position:absolute;top:0;left:0;width:90%;overflow:hidden;white-space:nowrap;color:var(--red);}
+  /* --fill is set inline next to the score so the stars can't drift from the number. */
+  .starbar .fill{position:absolute;top:0;left:0;width:var(--fill,100%);overflow:hidden;white-space:nowrap;color:var(--red);}
   .rp-count{font-family:'IBM Plex Mono',monospace;font-size:0.7rem;letter-spacing:0.06em;text-transform:uppercase;color:var(--slate);}
   .rp-metrics{display:flex;gap:clamp(18px,3vw,34px);flex-wrap:wrap;flex:1 1 auto;justify-content:space-between;border-left:1px solid var(--rule);padding-left:clamp(20px,4vw,44px);}
   @media (max-width:560px){.rp-metrics{border-left:none;padding-left:0;border-top:1px solid var(--rule);padding-top:16px;width:100%;}}
@@ -668,47 +669,51 @@
     <div class="sec-head reveal">
       <span class="label">Patient notes</span>
       <h2>Trusted by patients across Florida</h2>
-      <p>Verified reviews from people I&rsquo;ve had the privilege to care for, collected through Zocdoc.</p>
+      <p>Verified reviews from people I&rsquo;ve had the privilege to care for, collected through WebMD.</p>
     </div>
 
     <div class="rating-panel reveal">
       <div class="rp-score">
-        <span class="rp-num">4.65</span>
+        <span class="rp-num">5.0</span>
         <span class="rp-right">
-          <span class="starbar" role="img" aria-label="Rated 4.65 out of 5 stars">
+          <span class="starbar" role="img" aria-label="Rated 5.0 out of 5 stars" style="--fill:100%">
             <span class="base" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             <span class="fill" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
           </span>
-          <span class="rp-count">17 verified reviews</span>
+          <span class="rp-count">20 verified reviews</span>
         </span>
       </div>
+      <!-- Percentages are WebMD's "Did Well / Needs Improvement" tallies: 13 of 13
+           respondents answered "Did Well" on both, with 0 marking needs improvement. -->
       <div class="rp-metrics">
-        <div class="rp-metric"><span class="rp-mval">4.77</span><span class="rp-mlabel">Bedside manner</span></div>
-        <div class="rp-metric"><span class="rp-mval">4.85</span><span class="rp-mlabel">Wait time</span></div>
-        <div class="rp-metric"><span class="rp-mval">Zocdoc</span><span class="rp-mlabel">Verified source</span></div>
+        <div class="rp-metric"><span class="rp-mval">100%</span><span class="rp-mlabel">Answered my questions</span></div>
+        <div class="rp-metric"><span class="rp-mval">100%</span><span class="rp-mlabel">Gave clear instructions</span></div>
+        <div class="rp-metric"><span class="rp-mval">WebMD</span><span class="rp-mlabel">Verified source</span></div>
       </div>
     </div>
 
     <div class="review-grid">
       <figure class="review-card reveal">
         <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Verified patient</span>
-        <blockquote>&ldquo;I wish I would have found her sooner. She was god-sent &mdash; so sweet, educated, and a great listener. Can&rsquo;t wait to talk to her next visit.&rdquo;</blockquote>
-        <figcaption><b>Janet W.</b> &middot; Zocdoc &middot; Jul 2026</figcaption>
+        <blockquote>&ldquo;My visit with Stephanie went as well as someone could possibly hope for. She is incredibly attentive, highly professional, and creates a welcoming, non-judgmental space. I felt genuinely heard and supported throughout our conversation.&rdquo;</blockquote>
+        <figcaption><b>WebMD</b> &middot; Jul 2026</figcaption>
       </figure>
       <figure class="review-card reveal">
         <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Verified patient</span>
-        <blockquote>&ldquo;I&rsquo;ve been a night-shift nurse for years and had a lot of trouble sleeping. Ms. Alvarez really worked with me to find something that would finally help me fall and stay asleep.&rdquo;</blockquote>
-        <figcaption><b>R.Y.</b> &middot; Zocdoc</figcaption>
+        <blockquote>&ldquo;From my very first appointment I felt heard and understood without any judgment. She took the time to explain everything clearly and we came up with a treatment plan that has genuinely made a difference.&rdquo;</blockquote>
+        <figcaption><b>WebMD</b> &middot; Jun 2026</figcaption>
       </figure>
       <figure class="review-card reveal">
         <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Verified patient</span>
-        <blockquote>&ldquo;Stephanie was wonderful. I didn&rsquo;t have insurance, and she worked with me and was still able to help &mdash; and the rate was reasonable.&rdquo;</blockquote>
-        <figcaption><b>M.T.</b> &middot; Zocdoc</figcaption>
+        <blockquote>&ldquo;I wish I would have found her sooner. She was god sent!!! So sweet, educated, great listener.&rdquo;</blockquote>
+        <figcaption><b>WebMD</b> &middot; Jul 2026</figcaption>
       </figure>
     </div>
 
     <div class="reviews-cta reveal">
-      <a href="https://www.zocdoc.com/doctor/stephanie-alvarez-aprn-msn-pmhnp-751826" target="_blank" rel="noopener" class="btn btn-ink">Read all 17 verified reviews on Zocdoc
+      <!-- WebMD profile: 5.0 from 20 ratings, and bookings started here are not billed
+           as Zocdoc marketplace referrals. Prefer this over the Zocdoc /doctor/ profile. -->
+      <a href="https://doctor.webmd.com/doctor/stephanie-alvarez-c5f31de7-a77f-4622-914b-fb49b6300fb9-overview" target="_blank" rel="noopener" class="btn btn-ink">Read all 20 verified reviews on WebMD
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
     </div>
