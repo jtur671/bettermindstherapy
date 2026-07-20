@@ -13,6 +13,35 @@
 <meta property="og:title" content="Better Minds Therapy &amp; Wellness">
 <meta property="og:description" content="Compassionate, whole-person telehealth psychiatric care across Florida.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MedicalBusiness",
+  "name": "Better Minds Therapy & Wellness",
+  "url": "https://bettermindsfl.com/",
+  "telephone": "+1-786-380-5836",
+  "medicalSpecialty": "Psychiatric",
+  "knowsLanguage": ["en", "es"],
+  "areaServed": {
+    "@type": "State",
+    "name": "Florida"
+  },
+  "contactPoint": {
+    "@type": "ContactPoint",
+    "contactType": "customer service",
+    "telephone": "+1-786-380-5836",
+    "availableLanguage": ["English", "Spanish"]
+  },
+  "founder": {
+    "@type": "Person",
+    "name": "Stephanie Alvarez",
+    "honorificSuffix": "MSN, ARNP, PMHNP-BC",
+    "jobTitle": "Psychiatric Mental Health Nurse Practitioner",
+    "knowsLanguage": ["en", "es"]
+  }
+}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Zilla+Slab:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
@@ -545,6 +574,7 @@
       <div class="mini-trust">
         <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Board-certified PMHNP-BC &middot; no referral needed</span>
         <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>In-network with most major insurance &middot; self-pay sliding scale</span>
+        <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span lang="es">Se habla español &middot; Consultas completas en español</span></span>
       </div>
     </div>
     <div class="hero-r reveal">
@@ -600,7 +630,7 @@
     <div class="about-copy reveal">
       <span class="label">The provider</span>
       <p class="voice">I became a Psychiatric Nurse Practitioner to help people not just survive hard seasons, but actually <em>feel better</em> &mdash; with care that takes the time to listen first.</p>
-      <p>My background spans both psychiatric and emergency nursing, which gives me a steady, experienced hand in every patient relationship. I founded Better Minds Therapy &amp; Wellness to bring thoughtful, whole-person psychiatric care to the Miami&ndash;Fort Lauderdale community and beyond, entirely by telehealth &mdash; so getting support fits into your life rather than disrupting it.</p>
+      <p>My background spans both psychiatric and emergency nursing, which gives me a steady, experienced hand in every patient relationship. I founded Better Minds Therapy &amp; Wellness to bring thoughtful, whole-person psychiatric care to the Miami&ndash;Fort Lauderdale community and beyond, entirely by telehealth &mdash; so getting support fits into your life rather than disrupting it. I see patients in both English and Spanish &mdash; being able to describe what you&rsquo;re feeling in your own language is often the difference between being treated and being understood.</p>
       <p>I work collaboratively with therapists, primary care providers, and OB-GYNs when that&rsquo;s part of a patient&rsquo;s care &mdash; and for many patients, I provide both therapy and medication management myself, so care stays consistent under one roof.</p>
     </div>
   </div>
@@ -709,7 +739,11 @@
       </figure>
       <figure class="review-card reveal">
         <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Verified patient</span>
-        <blockquote>&ldquo;From my very first appointment I felt heard and understood without any judgment. She took the time to explain everything clearly and we came up with a treatment plan that has genuinely made a difference.&rdquo;</blockquote>
+        <!-- Verbatim WebMD review, quoted from its second sentence. The original opens by
+             addressing Stephanie with a physician title, which Spanish-speaking patients use
+             for any clinician. She is a PMHNP, so that sentence is left out rather than
+             republished as our own marketing. No words within the quote are altered. -->
+        <blockquote lang="es">&ldquo;Desde la primera cita me sentí escuchada y comprendida, sin juicios. Me ayudó a entender lo que estaba pasando con mi salud mental y encontramos un plan de tratamiento que realmente ha funcionado. Es muy profesional pero también muy humana.&rdquo;</blockquote>
         <figcaption><b>WebMD</b> &middot; Jun 2026</figcaption>
       </figure>
       <figure class="review-card reveal">
@@ -973,6 +1007,7 @@
     <div class="fd-msg bot">Hi &mdash; I&rsquo;m the Better Minds front desk. I can answer quick questions about insurance, booking, and how telehealth works. Pick a question below.</div>
   </div>
   <div class="fd-replies">
+    <button class="fd-chip" data-q="espanol" lang="es">¿Hablan español?</button>
     <button class="fd-chip" data-q="referral">Do I need a referral?</button>
     <button class="fd-chip" data-q="insurance">What insurance do you take?</button>
     <button class="fd-chip" data-q="how">How do telehealth visits work?</button>
@@ -1056,14 +1091,16 @@
     treat: {q:'What do you treat?', a:'Anxiety, depression, ADHD, trauma &amp; PTSD, postpartum &amp; maternal mental health, and sleep. <a href="#services" data-fd-link>See services &rarr;</a>'},
     ages: {q:'What ages do you see?', a:'Adolescents ages 13 and up, as well as adults.'},
     both: {q:'Therapy, meds, or both?', a:'Both, under one roof. Many patients do well with one or the other &mdash; you decide together what fits.'},
-    cost: {q:'No insurance &mdash; what are my options?', a:'A self-pay sliding scale so cost isn&rsquo;t a barrier, and you&rsquo;ll get a Good Faith Estimate before your visit.'},
-    location: {q:'Where are you located?', a:'100% telehealth &mdash; Stephanie sees patients anywhere in Florida.'}
+    cost: {q:'No insurance — what are my options?', a:'A self-pay sliding scale so cost isn&rsquo;t a barrier, and you&rsquo;ll get a Good Faith Estimate before your visit.'},
+    location: {q:'Where are you located?', a:'100% telehealth &mdash; Stephanie sees patients anywhere in Florida.'},
+    espanol: {q:'¿Hablan español?', lang:'es', a:'Sí. Stephanie es bilingüe y atiende consultas completas en español &mdash; evaluación psiquiátrica, manejo de medicamentos y terapia. No necesita intérprete ni traer a un familiar para traducir.'}
   };
   function fdAsk(key){
     const item = FD_QA[key];
     if (!item) return;
     const u = document.createElement('div'); u.className = 'fd-msg user'; u.textContent = item.q;
     const b = document.createElement('div'); b.className = 'fd-msg bot'; b.innerHTML = item.a;
+    if (item.lang) { u.lang = item.lang; b.lang = item.lang; }
     fdThread.appendChild(u); fdThread.appendChild(b);
     fdThread.scrollTop = fdThread.scrollHeight;
   }
