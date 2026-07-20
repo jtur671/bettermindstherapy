@@ -71,13 +71,13 @@ Expected: `FAIL` — none of those three strings exist yet.
 Replace `index.html:672`:
 
 ```html
-      <p>Verified reviews from people I&rsquo;ve had the privilege to care for, collected through WebMD and Google.</p>
+      <p>Reviews from people I&rsquo;ve had the privilege to care for, collected through WebMD and Google.</p>
 ```
 
 Replace `index.html:683`:
 
 ```html
-          <span class="rp-count">27 verified reviews</span>
+          <span class="rp-count">27 reviews across WebMD and Google</span>
 ```
 
 Replace `index.html:686-692` (the comment and the whole `.rp-metrics` block):
@@ -90,7 +90,7 @@ Replace `index.html:686-692` (the comment and the whole `.rp-metrics` block):
       <div class="rp-metrics">
         <div class="rp-metric"><span class="rp-mval">20</span><span class="rp-mlabel">WebMD reviews</span></div>
         <div class="rp-metric"><span class="rp-mval">7</span><span class="rp-mlabel">Google reviews</span></div>
-        <div class="rp-metric"><span class="rp-mval">100%</span><span class="rp-mlabel">Answered my questions</span></div>
+        <div class="rp-metric"><span class="rp-mval">100%</span><span class="rp-mlabel">WebMD: answered my questions</span></div>
       </div>
 ```
 
@@ -313,7 +313,7 @@ A green merge proves only that GitHub accepted the commit — not that Netlify b
 ```bash
 for i in $(seq 1 10); do
   body=$(curl -s -L --max-time 20 https://bettermindsfl.com/)
-  if echo "$body" | grep -q "27 verified reviews"; then
+  if echo "$body" | grep -q "27 reviews across WebMD and Google"; then
     echo "DEPLOYED"
     echo "$body" | grep -c 'maps?cid=3359164360873052471' | xargs echo "google links (expect 3):"
     echo "$body" | grep -c 'zocdoc.com/doctor'            | xargs echo "zocdoc profile links (expect 0):"
