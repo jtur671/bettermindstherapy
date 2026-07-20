@@ -986,6 +986,7 @@
     <button class="fd-chip" data-q="both">Therapy, meds, or both?</button>
     <button class="fd-chip" data-q="cost">No insurance &mdash; options?</button>
     <button class="fd-chip" data-q="location">Where are you located?</button>
+    <button class="fd-chip" data-q="espanol" lang="es">¿Hablan español?</button>
   </div>
   <div class="fd-foot">
     <span class="fd-crisis"><b>Crisis?</b> Call or text 988, or 911.</span>
@@ -1062,13 +1063,15 @@
     ages: {q:'What ages do you see?', a:'Adolescents ages 13 and up, as well as adults.'},
     both: {q:'Therapy, meds, or both?', a:'Both, under one roof. Many patients do well with one or the other &mdash; you decide together what fits.'},
     cost: {q:'No insurance &mdash; what are my options?', a:'A self-pay sliding scale so cost isn&rsquo;t a barrier, and you&rsquo;ll get a Good Faith Estimate before your visit.'},
-    location: {q:'Where are you located?', a:'100% telehealth &mdash; Stephanie sees patients anywhere in Florida.'}
+    location: {q:'Where are you located?', a:'100% telehealth &mdash; Stephanie sees patients anywhere in Florida.'},
+    espanol: {q:'¿Hablan español?', lang:'es', a:'Sí. Stephanie es bilingüe y atiende consultas completas en español &mdash; evaluación psiquiátrica, manejo de medicamentos y terapia. No necesita intérprete ni traer a un familiar para traducir.'}
   };
   function fdAsk(key){
     const item = FD_QA[key];
     if (!item) return;
     const u = document.createElement('div'); u.className = 'fd-msg user'; u.textContent = item.q;
     const b = document.createElement('div'); b.className = 'fd-msg bot'; b.innerHTML = item.a;
+    if (item.lang) { u.lang = item.lang; b.lang = item.lang; }
     fdThread.appendChild(u); fdThread.appendChild(b);
     fdThread.scrollTop = fdThread.scrollHeight;
   }
