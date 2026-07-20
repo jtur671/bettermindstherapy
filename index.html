@@ -266,7 +266,7 @@
   @media (max-width:560px){.rp-metrics{border-left:none;padding-left:0;border-top:1px solid var(--rule);padding-top:16px;width:100%;}}
   .rp-metric{display:flex;flex-direction:column;gap:5px;}
   .rp-mval{font-family:'Zilla Slab',serif;font-weight:600;font-size:1.3rem;color:var(--ink);line-height:1;}
-  .rp-mlabel{font-family:'IBM Plex Mono',monospace;font-size:0.62rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--slate-soft);}
+  .rp-mlabel{font-family:'IBM Plex Mono',monospace;font-size:0.62rem;letter-spacing:0.08em;text-transform:uppercase;color:var(--slate);}
 
   .review-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;}
   @media (max-width:840px){.review-grid{grid-template-columns:1fr;}}
@@ -291,6 +291,9 @@
   }
   .review-card figcaption b{color:var(--slate);font-weight:600;}
   .reviews-cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px;}
+  .review-ask{margin-top:14px;font-family:'IBM Plex Mono',monospace;font-size:0.72rem;letter-spacing:0.04em;color:var(--slate);}
+  .review-ask a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;}
+  .review-ask a:hover{color:var(--red);}
 
   /* ---------- PHILOSOPHY : signed chart note ---------- */
   .philosophy{background:var(--ink);color:var(--paper);}
@@ -669,7 +672,7 @@
     <div class="sec-head reveal">
       <span class="label">Patient notes</span>
       <h2>Trusted by patients across Florida</h2>
-      <p>Verified reviews from people I&rsquo;ve had the privilege to care for, collected through WebMD.</p>
+      <p>Reviews from people I&rsquo;ve had the privilege to care for, collected through WebMD and Google.</p>
     </div>
 
     <div class="rating-panel reveal">
@@ -680,15 +683,21 @@
             <span class="base" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
             <span class="fill" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
           </span>
-          <span class="rp-count">20 verified reviews</span>
+          <span class="rp-count">27 reviews across WebMD and Google</span>
         </span>
       </div>
-      <!-- Percentages are WebMD's "Did Well / Needs Improvement" tallies: 13 of 13
-           respondents answered "Did Well" on both, with 0 marking needs improvement. -->
+      <!-- Rating panel source data, re-check both before editing:
+           WebMD: 5.0 average from 20 ratings, confirmed Jul 2026.
+           https://doctor.webmd.com/doctor/stephanie-alvarez-c5f31de7-a77f-4622-914b-fb49b6300fb9-overview
+           Google: 5.0 average from 7 ratings, confirmed Jul 2026.
+           https://www.google.com/maps?cid=3359164360873052471
+           The combined 5.0 above is exact, not averaged, only because both sources are
+           independently 5.0. The 100% is WebMD's "Did Well" tally: 13 of 13 respondents
+           answered "Did Well", with 0 marking needs improvement. -->
       <div class="rp-metrics">
-        <div class="rp-metric"><span class="rp-mval">100%</span><span class="rp-mlabel">Answered my questions</span></div>
-        <div class="rp-metric"><span class="rp-mval">100%</span><span class="rp-mlabel">Gave clear instructions</span></div>
-        <div class="rp-metric"><span class="rp-mval">WebMD</span><span class="rp-mlabel">Verified source</span></div>
+        <div class="rp-metric"><span class="rp-mval">20</span><span class="rp-mlabel">WebMD reviews</span></div>
+        <div class="rp-metric"><span class="rp-mval">7</span><span class="rp-mlabel">Google reviews</span></div>
+        <div class="rp-metric"><span class="rp-mval">100%</span><span class="rp-mlabel">WebMD: answered my questions</span></div>
       </div>
     </div>
 
@@ -713,10 +722,19 @@
     <div class="reviews-cta reveal">
       <!-- WebMD profile: 5.0 from 20 ratings, and bookings started here are not billed
            as Zocdoc marketplace referrals. Prefer this over the Zocdoc /doctor/ profile. -->
-      <a href="https://doctor.webmd.com/doctor/stephanie-alvarez-c5f31de7-a77f-4622-914b-fb49b6300fb9-overview" target="_blank" rel="noopener" class="btn btn-ink">Read all 20 verified reviews on WebMD
+      <a href="https://doctor.webmd.com/doctor/stephanie-alvarez-c5f31de7-a77f-4622-914b-fb49b6300fb9-overview" target="_blank" rel="noopener" class="btn btn-ink">Read all 20 on WebMD
+        <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </a>
+      <!-- Canonical Google listing, derived from Maps feature ID
+           0xa6aec29e4eaf5883:0x2e9e263047fd8937 and confirmed to resolve. -->
+      <a href="https://www.google.com/maps?cid=3359164360873052471" target="_blank" rel="noopener" class="btn btn-line">Read 7 on Google
         <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
       </a>
     </div>
+    <!-- Aimed at existing patients, kept as a text link so it does not compete with the
+         two read buttons above, which serve prospective patients. Swap the href for the
+         g.page/r/<id>/review short link when available — it opens the review box directly. -->
+    <p class="review-ask reveal">Been seen at Better Minds? <a href="https://www.google.com/maps?cid=3359164360873052471" target="_blank" rel="noopener">Leave a review on Google</a></p>
   </div>
 </section>
 
@@ -888,6 +906,7 @@
             <li><a href="tel:7863805836">786-380-5836</a></li>
             <li><a href="mailto:bettermindstherapyandwellness@gmail.com">Email us</a></li>
             <li><a href="https://care.headway.co/providers/stephanie-alvarez-5" target="_blank" rel="noopener">Book online</a></li>
+            <li><a href="https://www.google.com/maps?cid=3359164360873052471" target="_blank" rel="noopener">Leave a Google review</a></li>
           </ul>
         </div>
       </div>
