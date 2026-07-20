@@ -50,18 +50,27 @@ as static as it is today (HTML, images, no `package.json`).
 
 ### 1.1 Rating panel — combined headline
 
-Headline becomes `5.0` over `27 verified reviews`. The tile count stays at three; only their content changes:
+Headline becomes `5.0` over `27 reviews across WebMD and Google`. The tile count stays at three; only
+their content changes:
 
 ```
    5.0  ★★★★★         20            7           100%
-   27 VERIFIED        WEBMD       GOOGLE      ANSWERED MY
-   REVIEWS            reviews     reviews      QUESTIONS
+   27 REVIEWS ACROSS  WEBMD       GOOGLE      WEBMD: ANSWERED
+   WEBMD AND GOOGLE   reviews     reviews      MY QUESTIONS
 ```
 
 Two of the three existing tiles are replaced. `WebMD — Verified source` goes, since source attribution
 now lives in the two count tiles. `100% Gave clear instructions` goes to make room for the Google
-count. `100% Answered my questions` is retained so the panel keeps one qualitative signal rather than
-becoming three bare numbers.
+count. The remaining `100%` tile is retained so the panel keeps one qualitative signal rather than
+becoming three bare numbers, but its label is scoped to `WebMD: answered my questions` — the figure is
+WebMD's 13-of-13 "Did Well" tally, and reading as 100% of all 27 would overstate it. Google collects no
+comparable metric.
+
+**The word "verified" is deliberately absent from the combined count.** WebMD verifies that a reviewer
+was a patient; Google does not — anyone with a Google account can post to the listing. Claiming all 27
+are verified is not substantiable, and for a healthcare advertiser that touches FTC endorsement
+guidance. The three `rc-badge` "Verified patient" labels on the quote cards stay, because all three
+quotes are WebMD's, where the term is accurate.
 
 `.rp-metrics` is already `display:flex; flex-wrap:wrap; justify-content:space-between`, so the swap
 requires no CSS change and continues to wrap on mobile. The `--fill` variable on `.starbar` stays at

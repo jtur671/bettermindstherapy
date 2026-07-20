@@ -142,7 +142,7 @@ standalone 'Verified source' tile into the two count tiles."
 - [ ] **Step 1: Write the failing assertion**
 
 ```bash
-test "$(grep -c 'maps?cid=3359164360873052471' index.html)" = "2" \
+test "$(grep -c 'href="https://www.google.com/maps?cid=3359164360873052471"' index.html)" = "2" \
   && test "$(grep -c 'class="review-ask' index.html)" = "1" \
   && test "$(grep -c '\.review-ask{' index.html)" = "1" \
   && echo PASS || echo FAIL
@@ -231,7 +231,7 @@ mix the two audiences."
 
 ```bash
 test "$(grep -c 'Leave a Google review' index.html)" = "1" \
-  && test "$(grep -c 'maps?cid=3359164360873052471' index.html)" = "3" \
+  && test "$(grep -c 'href="https://www.google.com/maps?cid=3359164360873052471"' index.html)" = "3" \
   && echo PASS || echo FAIL
 ```
 
@@ -315,7 +315,7 @@ for i in $(seq 1 10); do
   body=$(curl -s -L --max-time 20 https://bettermindsfl.com/)
   if echo "$body" | grep -q "27 reviews across WebMD and Google"; then
     echo "DEPLOYED"
-    echo "$body" | grep -c 'maps?cid=3359164360873052471' | xargs echo "google links (expect 3):"
+    echo "$body" | grep -c 'href="https://www.google.com/maps?cid=3359164360873052471"' | xargs echo "google links (expect 3):"
     echo "$body" | grep -c 'zocdoc.com/doctor'            | xargs echo "zocdoc profile links (expect 0):"
     echo "$body" | grep -c 'booking-link/practice'        | xargs echo "fee-free booking link (expect 1):"
     break
