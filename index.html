@@ -21,6 +21,21 @@
   "name": "Better Minds Therapy & Wellness",
   "url": "https://bettermindsfl.com/",
   "telephone": "+1-786-380-5836",
+  "email": "hello@bettermindsfl.com",
+  "image": "https://bettermindsfl.com/stephanie.png",
+  "logo": "https://bettermindsfl.com/bm-logo.png",
+  "priceRange": "$175 self-pay; most major insurance accepted",
+  "paymentAccepted": "Insurance, Credit Card",
+  "openingHoursSpecification": [{
+    "@type": "OpeningHoursSpecification",
+    "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"],
+    "opens": "08:00",
+    "closes": "19:00"
+  }],
+  "sameAs": [
+    "https://www.google.com/maps?cid=3359164360873052471",
+    "https://doctor.webmd.com/doctor/stephanie-alvarez-c5f31de7-a77f-4622-914b-fb49b6300fb9-overview"
+  ],
   "medicalSpecialty": "Psychiatric",
   "knowsLanguage": ["en", "es"],
   "areaServed": {
@@ -218,6 +233,18 @@
   .stamp .cred{font-size:0.72rem;line-height:2;letter-spacing:0.12em;text-transform:uppercase;}
   .stamp .seal{width:26px;height:26px;margin:12px auto 0;border-radius:50%;border:1.5px solid var(--red);display:flex;align-items:center;justify-content:center;}
   .stamp .seal svg{width:14px;height:14px;}
+  .stamp-photo{width:104px;height:104px;border-radius:50%;object-fit:cover;object-position:50% 18%;display:block;margin:0 auto 14px;border:2px solid var(--red);background:var(--paper-3);}
+  .stamp .msep{display:none;}
+  @media (max-width:820px){
+    .hero-r{padding:18px 16px;}
+    .stamp{display:grid;grid-template-columns:76px 1fr;column-gap:14px;align-items:center;text-align:left;padding:12px 16px;transform:none;width:100%;max-width:420px;}
+    .stamp-photo{width:76px;height:76px;margin:0;grid-row:1 / span 2;}
+    .stamp b{margin:0 0 2px;font-size:1rem;}
+    .stamp .cred{line-height:1.5;font-size:0.64rem;letter-spacing:0.06em;}
+    .stamp .cred br{display:none;}
+    .stamp .msep{display:inline;}
+    .stamp .seal{display:none;}
+  }
 
   /* ---------- INSURANCE BAND (light trust strip) ---------- */
   .band{background:var(--paper-2);border-bottom:1px solid var(--rule);}
@@ -518,7 +545,8 @@
   .fd-foot .btn{padding:8px 15px;font-size:0.8rem;flex-shrink:0;}
 
   @media (max-width:640px){
-    .fd-launch{right:16px;bottom:calc(92px + env(safe-area-inset-bottom));padding:11px 16px;}
+    .fd-launch{right:16px;bottom:calc(92px + env(safe-area-inset-bottom));padding:13px;}
+    .fd-launch .fd-label,.fd-launch .fd-dot{display:none;}
     .fd-panel{right:0;left:0;bottom:0;width:100%;max-width:100%;border-radius:12px 12px 0 0;max-height:calc(100vh - 76px);}
     body.fd-open{overflow:hidden;}
     body.fd-open .mobile-cta{display:none;}
@@ -573,14 +601,15 @@
       </div>
       <div class="mini-trust">
         <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Board-certified PMHNP-BC &middot; no referral needed</span>
-        <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>In-network with most major insurance &middot; self-pay sliding scale</span>
+        <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>In-network with most major insurance &middot; self-pay $175, sliding scale</span>
         <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg><span lang="es">Se habla español &middot; Consultas completas en español</span></span>
       </div>
     </div>
     <div class="hero-r reveal">
       <div class="stamp" role="img" aria-label="Stephanie Alvarez, MSN, ARNP, PMHNP-BC — board certified, State of Florida">
+        <img class="stamp-photo" src="stephanie.png" alt="" width="104" height="104">
         <b>Stephanie Alvarez</b>
-        <div class="cred">MSN &middot; ARNP<br>PMHNP-BC<br>Board Certified<br>State of Florida</div>
+        <div class="cred">MSN &middot; ARNP<br><span class="msep"> &middot; </span>PMHNP-BC<br><span class="msep"> &middot; </span>Board Certified<br><span class="msep"> &middot; </span>State of Florida</div>
         <div class="seal" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="#A32D22" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       </div>
     </div>
@@ -591,7 +620,7 @@
 <div class="band">
   <div class="container">
     <span class="bi"><b>In-network</b><strong>Aetna &middot; Cigna &middot; United &middot; Carelon</strong></span>
-    <span class="bi"><b>Self-pay</b><strong>Sliding scale available</strong></span>
+    <span class="bi"><b>Self-pay</b><strong>$175 &middot; sliding scale available</strong></span>
     <span class="bi"><b>Referral</b><strong>Not required</strong></span>
   </div>
 </div>
@@ -657,7 +686,7 @@
       </div>
       <div class="dx-row">
         <span class="code" aria-hidden="true">F90</span>
-        <span class="name">ADHD &mdash; adults &amp; adolescents<span>Thorough evaluation and ongoing management for focus and follow-through.</span></span>
+        <span class="name">ADHD &mdash; adults &amp; teens 16+<span>Thorough evaluation and ongoing management for focus and follow-through.</span></span>
         <span class="mod">Eval &middot; Meds</span>
       </div>
       <div class="dx-row">
@@ -733,17 +762,17 @@
 
     <div class="review-grid">
       <figure class="review-card reveal">
-        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Verified patient</span>
+        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Google review</span>
         <blockquote>&ldquo;Stephanie is compassionate, attentive and genuinely invested in the well-being of her patients. She creates a welcoming, judgment-free environment where you feel heard, respected and supported.&rdquo;</blockquote>
         <figcaption><b>Google</b> &middot; Dec 2026</figcaption>
       </figure>
       <figure class="review-card reveal">
-        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Verified patient</span>
+        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> WebMD review</span>
         <blockquote>&ldquo;My visit with Stephanie went as well as someone could possibly hope for. She is incredibly attentive, highly professional, and creates a welcoming, non-judgmental space. I felt genuinely heard and supported throughout our conversation.&rdquo;</blockquote>
         <figcaption><b>WebMD</b> &middot; Jul 2026</figcaption>
       </figure>
       <figure class="review-card reveal">
-        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Verified patient</span>
+        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> WebMD review</span>
         <!-- Verbatim WebMD review, quoted from its second sentence. The original opens by
              addressing Stephanie with a physician title, which Spanish-speaking patients use
              for any clinician. She is a PMHNP, so that sentence is left out rather than
@@ -752,17 +781,17 @@
         <figcaption><b>WebMD</b> &middot; Jun 2026</figcaption>
       </figure>
       <figure class="review-card reveal">
-        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Verified patient</span>
+        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Google review</span>
         <blockquote>&ldquo;Super responsive (especially with pharmacy&rsquo;s), helpful &amp; superb &mdash; 5/5 stars&rdquo;</blockquote>
         <figcaption><b>Google</b> &middot; Dec 2026</figcaption>
       </figure>
       <figure class="review-card reveal">
-        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Verified patient</span>
+        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> WebMD review</span>
         <blockquote>&ldquo;Professional, warm, and easy to schedule with. Refills and follow-ups were always handled quickly. Highly recommend&rdquo;</blockquote>
         <figcaption><b>WebMD</b> &middot; Oct 2026</figcaption>
       </figure>
       <figure class="review-card reveal">
-        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> Verified patient</span>
+        <span class="rc-badge"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg> WebMD review</span>
         <blockquote>&ldquo;I wish I would have found her sooner. She was god sent!!! So sweet, educated, great listener.&rdquo;</blockquote>
         <figcaption><b>WebMD</b> &middot; Jul 2026</figcaption>
       </figure>
@@ -817,7 +846,7 @@
       </ul>
       <div class="sliding-card reveal">
         <h3>Self-pay &amp; sliding scale</h3>
-        <p>Don&rsquo;t have insurance, or facing a high copay? We&rsquo;ll work with you to find a reasonable, fair price so cost isn&rsquo;t a barrier to getting the care you need. Everyone deserves access to quality psychiatric care, regardless of insurance.</p>
+        <p><strong>Self-pay visits are $175.</strong> Don&rsquo;t have insurance, or facing a high copay? We&rsquo;ll work with you to find a reasonable, fair price so cost isn&rsquo;t a barrier to getting the care you need. Everyone deserves access to quality psychiatric care, regardless of insurance.</p>
       </div>
     </div>
     <p class="gfe-note reveal"><b>Good Faith Estimate.</b> Under the federal No Surprises Act, patients who are uninsured or paying out of pocket have the right to receive a Good Faith Estimate of expected costs before scheduling care. You&rsquo;ll be provided one on request, or automatically before your visit. Learn more at <a href="https://www.cms.gov/nosurprises" target="_blank" rel="noopener">cms.gov/nosurprises</a>.</p>
@@ -833,7 +862,7 @@
       <p>If you&rsquo;re a therapist, counselor, PCP, OB-GYN, or psychologist, here&rsquo;s what to expect when referring a client to Better Minds.</p>
     </div>
     <div class="providers-grid reveal">
-      <div class="refer-card"><h3><span class="step-num">01</span> Who I treat</h3><p>Adolescents (ages 13+) and adults with anxiety, depression, ADHD, trauma-related conditions, and women&rsquo;s/perinatal mental health concerns &mdash; for therapy, medication management, or both.</p></div>
+      <div class="refer-card"><h3><span class="step-num">01</span> Who I treat</h3><p>Teens (ages 16+) and adults with anxiety, depression, ADHD, trauma-related conditions, and women&rsquo;s/perinatal mental health concerns &mdash; for therapy, medication management, or both.</p></div>
       <div class="refer-card"><h3><span class="step-num">02</span> How to refer</h3><p>Send your client&rsquo;s name and best contact method by email, or have them book directly online. No formal referral paperwork required &mdash; a quick note is enough to get started.</p></div>
       <div class="refer-card"><h3><span class="step-num">03</span> Staying in the loop</h3><p>With the client&rsquo;s written consent, I&rsquo;m glad to communicate directly with their existing therapist or PCP about shared treatment goals and progress.</p></div>
       <div class="refer-card"><h3><span class="step-num">04</span> Collaborative philosophy</h3><p>I see medication management as one part of a larger care team. I never aim to replace the therapeutic relationship you&rsquo;ve built &mdash; only to support it.</p></div>
@@ -863,7 +892,7 @@
       <details><summary>What happens during my first visit?</summary><p>Your first visit is a full psychiatric evaluation &mdash; we&rsquo;ll talk through your history, current symptoms, and goals, and build a plan together. It typically runs longer than follow-up visits so there&rsquo;s time to cover everything.</p></details>
       <details><summary>Is telehealth as effective as an in-person visit?</summary><p>For psychiatric medication management, yes &mdash; research consistently supports telehealth as an effective format, and many patients find it more comfortable and easier to fit into their schedule.</p></details>
       <details><summary>What if my insurance isn&rsquo;t listed?</summary><p>Reach out and ask &mdash; insurance networks change. And if you don&rsquo;t have insurance or have a high copay, we&rsquo;ll work with you to find a reasonable, fair self-pay price so cost doesn&rsquo;t have to be a barrier to getting support.</p></details>
-      <details><summary>What ages do you see?</summary><p>I see adolescents ages 13 and up, as well as adults. Whether care is a good fit for a particular teen is something we&rsquo;ll confirm during the first visit.</p></details>
+      <details><summary>What ages do you see?</summary><p>I see teens ages 16 and up, as well as adults. Whether care is a good fit for a particular teen is something we&rsquo;ll confirm during the first visit.</p></details>
       <details><summary>Do you prescribe controlled substances?</summary><p>This is evaluated case-by-case based on your history and clinical presentation, consistent with safe prescribing guidelines. We can discuss specifics during your evaluation.</p></details>
       <details><summary>Do you treat ADHD in adults?</summary><p>Yes &mdash; adult ADHD is one of my core focus areas, including evaluation, diagnosis, and ongoing medication management.</p></details>
       <details><summary>Do I need both therapy and medication?</summary><p>Not necessarily. Some people do well with medication alone, others with therapy alone, and many benefit most from both together. We&rsquo;ll talk through what makes sense for your specific situation.</p></details>
@@ -924,7 +953,7 @@
         <a href="#top" class="brand" aria-label="Better Minds Therapy and Wellness home">
           <span><span class="brand-name">Better Minds</span><small>Therapy &amp; Wellness</small></span>
         </a>
-        <p>Compassionate, whole-person telehealth psychiatric care for adolescents (13+) and adults across Florida.</p>
+        <p>Compassionate, whole-person telehealth psychiatric care for teens (16+) and adults across Florida.</p>
         <div class="social">
           <a href="https://www.linkedin.com/in/stephanie-alvarez-msn-arnp-pmhnp-bc-856679211" target="_blank" rel="noopener" aria-label="Better Minds on LinkedIn">
             <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
@@ -987,7 +1016,7 @@
     <div class="modal-body">
       <a class="book-opt" href="https://care.headway.co/providers/stephanie-alvarez-5" target="_blank" rel="noopener">
         <span class="ot"><span class="oname">Book with insurance</span><span class="arrow"><svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></span></span>
-        <span class="odesc">Through Headway &mdash; most major plans, or a self-pay sliding scale.</span>
+        <span class="odesc">Through Headway &mdash; most major plans, or self-pay ($175, sliding scale available).</span>
       </a>
       <!-- Call/text option (Zocdoc paused Dec 2026; no free consult offered) -->
         <a class="book-opt" href="tel:+17863805836">
@@ -1004,10 +1033,10 @@
 </div>
 
 <!-- FRONT DESK (quick answers) WIDGET -->
-<button class="fd-launch" id="fdLaunch" aria-haspopup="dialog" aria-controls="fdPanel">
+<button class="fd-launch" id="fdLaunch" aria-label="Questions?" aria-haspopup="dialog" aria-controls="fdPanel">
   <span class="fd-dot" aria-hidden="true"></span>
   <svg viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M21 11.5a8.5 8.5 0 0 1-8.5 8.5c-1.3 0-2.6-.3-3.7-.85L3 21l1.85-5.8A8.5 8.5 0 1 1 21 11.5Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
-  Questions?
+  <span class="fd-label">Questions?</span>
 </button>
 <div class="fd-panel" id="fdPanel" role="dialog" aria-modal="false" aria-label="Front desk quick answers">
   <div class="fd-head">
@@ -1100,12 +1129,12 @@
 
   const FD_QA = {
     referral: {q:'Do I need a referral?', a:'No referral is needed &mdash; you can book directly. If you already see a therapist or PCP, Stephanie is glad to coordinate with them, with your permission.'},
-    insurance: {q:'What insurance do you take?', a:'In-network with Aetna, Cigna, United Healthcare (Optum/Oscar/Oxford), Carelon, and more, plus a self-pay sliding scale. <a href="#access" data-fd-link>See the full list &rarr;</a>'},
+    insurance: {q:'What insurance do you take?', a:'In-network with Aetna, Cigna, United Healthcare (Optum/Oscar/Oxford), Carelon, and more, plus self-pay ($175, sliding scale available). <a href="#access" data-fd-link>See the full list &rarr;</a>'},
     how: {q:'How do telehealth visits work?', a:'Book online &rarr; complete a few short intake forms &rarr; meet by secure video &rarr; regular follow-ups. All from wherever you&rsquo;re comfortable in Florida.'},
     treat: {q:'What do you treat?', a:'Anxiety, depression, ADHD, trauma &amp; PTSD, postpartum &amp; maternal mental health, and sleep. <a href="#services" data-fd-link>See services &rarr;</a>'},
-    ages: {q:'What ages do you see?', a:'Adolescents ages 13 and up, as well as adults.'},
+    ages: {q:'What ages do you see?', a:'Teens ages 16 and up, as well as adults.'},
     both: {q:'Therapy, meds, or both?', a:'Both, under one roof. Many patients do well with one or the other &mdash; you decide together what fits.'},
-    cost: {q:'No insurance — what are my options?', a:'A self-pay sliding scale so cost isn&rsquo;t a barrier, and you&rsquo;ll get a Good Faith Estimate before your visit.'},
+    cost: {q:'No insurance — what are my options?', a:'Self-pay visits are $175, with a sliding scale so cost isn&rsquo;t a barrier, and you&rsquo;ll get a Good Faith Estimate before your visit.'},
     location: {q:'Where are you located?', a:'100% telehealth &mdash; Stephanie sees patients anywhere in Florida.'},
     espanol: {q:'¿Hablan español?', lang:'es', a:'Sí. Stephanie es bilingüe y atiende consultas completas en español &mdash; evaluación psiquiátrica, manejo de medicamentos y terapia. No necesita intérprete ni traer a un familiar para traducir.'}
   };
