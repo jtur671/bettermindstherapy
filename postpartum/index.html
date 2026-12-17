@@ -608,6 +608,13 @@
 .cond-body ol.steps{padding-left:1.2em;display:grid;gap:10px;}
 .cond-body .faq-list{margin-top:8px;}
 .cond-body .related{margin-top:40px;padding-top:22px;border-top:1px solid var(--rule);font-size:0.95rem;color:var(--slate);}
+.guide-box{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid var(--rule);border-top:4px solid var(--red);border-radius:var(--radius);padding:18px 20px;margin:0 0 34px;}
+.guide-box .gb-cover{width:96px;height:124px;background:var(--ink);border-radius:4px;display:flex;flex-direction:column;justify-content:flex-end;padding:9px;color:#fff;font-family:'Zilla Slab',serif;font-weight:700;font-size:13px;line-height:1.05;box-shadow:var(--shadow-sm);}
+.guide-box .gb-cover em{font-style:normal;color:var(--red-soft);}
+.guide-box h3{font-size:1.2rem;margin:0 0 4px;}
+.guide-box p{margin:0 0 12px;font-size:0.97rem;color:var(--slate);}
+.guide-box .btn-row{display:flex;gap:10px;flex-wrap:wrap;}
+@media (max-width:520px){.guide-box{grid-template-columns:1fr}.guide-box .gb-cover{display:none}}
 </style>
 </head>
 <body id="top">
@@ -654,6 +661,7 @@
 <section class="cond-body">
   <div class="container">
     <div class="alert-box"><p><strong>Need help right now?</strong> If you&rsquo;re having thoughts of harming yourself or your baby, call or text <a href="tel:988">988</a> or call <a href="tel:911">911</a>. You can also call or text the National Maternal Mental Health Hotline, 24/7 in English and Spanish: <a href="tel:18338526262">1-833-TLC-MAMA (1-833-852-6262)</a>.</p></div>
+    <div class="guide-box" id="guide"><div class="gb-cover" aria-hidden="true">You&rsquo;re not alone, <em>mama.</em></div><div><h3>Free guide: New Mom&rsquo;s Mental Health Guide</h3><p>8 pages on baby blues vs postpartum depression and anxiety, signs to watch for, what helps, and a page for partners. Free to download, print and share.</p><div class="btn-row"><a class="btn btn-ink" href="/guides/new-moms-mental-health-guide.pdf" download>Download the guide (PDF)</a><a class="btn btn-line" href="/guides/guia-salud-mental-mamas.pdf" download hreflang="es" lang="es">En español</a></div></div></div>
     <h2>Baby blues, or something more?</h2>
     <p>Many new moms feel weepy, moody or overwhelmed in the first couple of weeks after birth. These &ldquo;baby blues&rdquo; usually fade on their own. If the feelings last longer than about two weeks, feel intense, or make it hard to get through the day, it may be postpartum depression or anxiety, and that&rsquo;s worth talking about.</p>
 
