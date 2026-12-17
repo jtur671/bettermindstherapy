@@ -608,6 +608,13 @@
 .cond-body ol.steps{padding-left:1.2em;display:grid;gap:10px;}
 .cond-body .faq-list{margin-top:8px;}
 .cond-body .related{margin-top:40px;padding-top:22px;border-top:1px solid var(--rule);font-size:0.95rem;color:var(--slate);}
+.guide-box{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid var(--rule);border-top:4px solid var(--red);border-radius:var(--radius);padding:18px 20px;margin:0 0 34px;}
+.guide-box .gb-cover{width:96px;height:124px;background:var(--ink);border-radius:4px;display:flex;flex-direction:column;justify-content:flex-end;padding:9px;color:#fff;font-family:'Zilla Slab',serif;font-weight:700;font-size:13px;line-height:1.05;box-shadow:var(--shadow-sm);}
+.guide-box .gb-cover em{font-style:normal;color:var(--red-soft);}
+.guide-box h3{font-size:1.2rem;margin:0 0 4px;}
+.guide-box p{margin:0 0 12px;font-size:0.97rem;color:var(--slate);}
+.guide-box .btn-row{display:flex;gap:10px;flex-wrap:wrap;}
+@media (max-width:520px){.guide-box{grid-template-columns:1fr}.guide-box .gb-cover{display:none}}
 </style>
 </head>
 <body id="top">
@@ -653,6 +660,7 @@
 <section class="cond-body">
   <div class="container">
     <div class="alert-box"><p><strong>¿Necesita ayuda ahora?</strong> Si tiene pensamientos de hacerse daño o de hacerle daño a su bebé, llame o envíe un texto al <a href="tel:988">988</a> (oprima 2 para español) o llame al <a href="tel:911">911</a>. También puede llamar o enviar un texto a la Línea Nacional de Salud Mental Materna, 24/7 en español e inglés: <a href="tel:18338526262">1-833-TLC-MAMA (1-833-852-6262)</a>.</p></div>
+    <div class="guide-box" id="guia"><div class="gb-cover" aria-hidden="true">No estás sola, <em>mamá.</em></div><div><h3>Guía gratis: Salud mental para mamás</h3><p>8 páginas sobre la tristeza posparto vs la depresión y la ansiedad posparto, señales a vigilar, lo que ayuda y una página para la pareja. Gratis para descargar, imprimir y compartir.</p><div class="btn-row"><a class="btn btn-ink" href="/guides/guia-salud-mental-mamas.pdf" download>Descargar la guía (PDF)</a><a class="btn btn-line" href="/guides/new-moms-mental-health-guide.pdf" download hreflang="en" lang="en">In English</a></div></div></div>
     <h2>¿Tristeza posparto o algo más?</h2>
     <p>Muchas mamás se sienten sensibles, irritables o abrumadas en las primeras dos semanas después del parto. Esta &ldquo;tristeza posparto&rdquo; (baby blues) suele pasar sola. Si los sentimientos duran más de unas dos semanas, son muy intensos o le hacen difícil funcionar en el día a día, puede ser depresión o ansiedad posparto, y vale la pena hablarlo.</p>
 
