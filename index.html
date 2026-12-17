@@ -290,6 +290,16 @@
   .dx-row .name{font-family:'Zilla Slab',serif;font-weight:500;font-size:1.12rem;color:var(--ink);}
   .dx-row .name span{display:block;font-family:'Public Sans',sans-serif;font-weight:400;font-size:0.86rem;color:var(--slate);margin-top:3px;line-height:1.45;}
   .dx-row .mod{font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:0.05em;text-transform:uppercase;color:var(--slate-soft);text-align:right;}
+  /* linked condition rows + hero shortcut chips */
+  a.dx-row{color:inherit;text-decoration:none;transition:background .15s ease;}
+  a.dx-row:hover{background:var(--paper-2);}
+  a.dx-row:focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .dx-row .name .dx-more{display:inline-flex;width:auto;line-height:1.2;align-items:center;gap:6px;margin-top:9px;font-family:'Public Sans',sans-serif;font-weight:600;font-size:0.84rem;color:var(--red);border:1px solid var(--red-soft,#e0a79e);border-radius:100px;padding:5px 12px;}
+  a.dx-row:hover .name .dx-more{background:var(--red);color:#fff;border-color:var(--red);}
+  .hero-paths{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 24px;font-size:0.92rem;color:var(--slate);}
+  .hero-paths a{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border:1px solid var(--rule);border-radius:100px;background:#fff;color:var(--ink);font-weight:600;text-decoration:none;font-size:0.88rem;}
+  .hero-paths a:hover{border-color:var(--red);color:var(--red);}
+  .hero .mini-trust a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;}
   @media (max-width:640px){
     .dx-row{grid-template-columns:44px 1fr;row-gap:6px;padding:15px 2px;}
     .dx-row .mod{grid-column:2;text-align:left;}
@@ -604,6 +614,7 @@
         </a>
         <a href="#about" class="btn btn-line">Meet Stephanie</a>
       </div>
+      <p class="hero-paths">Looking for help with: <a href="/adhd/">Adult ADHD&nbsp;&rarr;</a> <a href="/postpartum/">Postpartum depression &amp; anxiety&nbsp;&rarr;</a></p>
       <div class="mini-trust">
         <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Board-certified PMHNP-BC &middot; no referral needed</span>
         <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>In-network with most major insurance &middot; self-pay $175, sliding scale</span>
@@ -689,21 +700,21 @@
         <span class="name">Depression &amp; mood disorders<span>Evidence-based treatment with realistic day-to-day guidance.</span></span>
         <span class="mod">Therapy &middot; Meds</span>
       </div>
-      <div class="dx-row">
+      <a class="dx-row" href="/adhd/">
         <span class="code" aria-hidden="true">F90</span>
-        <span class="name">ADHD &mdash; adults &amp; teens 16+<span>Thorough evaluation and ongoing management for focus and follow-through. <a href="/adhd/">Learn more&nbsp;&rarr;</a></span></span>
+        <span class="name">ADHD &mdash; adults &amp; teens 16+<span>Thorough evaluation and ongoing management for focus and follow-through.</span><span class="dx-more">Learn more&nbsp;&rarr;</span></span>
         <span class="mod">Eval &middot; Meds</span>
-      </div>
+      </a>
       <div class="dx-row">
         <span class="code" aria-hidden="true">F43</span>
         <span class="name">Trauma &amp; PTSD<span>Trauma-informed evaluation and treatment for lasting effects of difficult experiences.</span></span>
         <span class="mod">Trauma-informed</span>
       </div>
-      <div class="dx-row">
+      <a class="dx-row" href="/postpartum/">
         <span class="code" aria-hidden="true">F53</span>
-        <span class="name">Postpartum &amp; maternal health<span>Support for mood and anxiety changes before, during, and after pregnancy. <a href="/postpartum/">Learn more&nbsp;&rarr;</a></span></span>
+        <span class="name">Postpartum &amp; maternal health<span>Support for mood and anxiety changes before, during, and after pregnancy.</span><span class="dx-more">Learn more&nbsp;&rarr;</span></span>
         <span class="mod">Perinatal</span>
-      </div>
+      </a>
       <div class="dx-row">
         <span class="code" aria-hidden="true">G47</span>
         <span class="name">Sleep &amp; insomnia<span>Often hand-in-hand with anxiety, depression, and ADHD.</span></span>
