@@ -291,6 +291,16 @@
   .dx-row .name{font-family:'Zilla Slab',serif;font-weight:500;font-size:1.12rem;color:var(--ink);}
   .dx-row .name span{display:block;font-family:'Public Sans',sans-serif;font-weight:400;font-size:0.86rem;color:var(--slate);margin-top:3px;line-height:1.45;}
   .dx-row .mod{font-family:'IBM Plex Mono',monospace;font-size:0.68rem;letter-spacing:0.05em;text-transform:uppercase;color:var(--slate-soft);text-align:right;}
+  /* linked condition rows + hero shortcut chips */
+  a.dx-row{color:inherit;text-decoration:none;transition:background .15s ease;}
+  a.dx-row:hover{background:var(--paper-2);}
+  a.dx-row:focus-visible{outline:2px solid var(--red);outline-offset:2px;}
+  .dx-row .name .dx-more{display:inline-flex;width:auto;line-height:1.2;align-items:center;gap:6px;margin-top:9px;font-family:'Public Sans',sans-serif;font-weight:600;font-size:0.84rem;color:var(--red);border:1px solid var(--red-soft,#e0a79e);border-radius:100px;padding:5px 12px;}
+  a.dx-row:hover .name .dx-more{background:var(--red);color:#fff;border-color:var(--red);}
+  .hero-paths{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:0 0 24px;font-size:0.92rem;color:var(--slate);}
+  .hero-paths a{display:inline-flex;align-items:center;gap:6px;padding:6px 13px;border:1px solid var(--rule);border-radius:100px;background:#fff;color:var(--ink);font-weight:600;text-decoration:none;font-size:0.88rem;}
+  .hero-paths a:hover{border-color:var(--red);color:var(--red);}
+  .hero .mini-trust a{color:var(--ink);text-decoration:underline;text-underline-offset:3px;}
   @media (max-width:640px){
     .dx-row{grid-template-columns:44px 1fr;row-gap:6px;padding:15px 2px;}
     .dx-row .mod{grid-column:2;text-align:left;}
@@ -604,6 +614,7 @@
         </a>
         <a href="#about" class="btn btn-line">Conozca a Stephanie</a>
       </div>
+      <p class="hero-paths">Más información sobre: <a href="/es/tdah/">TDAH en adultos&nbsp;&rarr;</a> <a href="/es/posparto/">Depresión y ansiedad posparto&nbsp;&rarr;</a></p>
       <div class="mini-trust">
         <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Enfermera practicante psiquiátrica certificada &middot; no necesita referido</span>
         <span><svg viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Aceptamos la mayoría de los seguros &middot; pago privado $175, con escala móvil</span>
@@ -689,21 +700,21 @@
         <span class="name">Depresión y cambios de ánimo<span>Tratamiento basado en evidencia, con orientación práctica para el día a día.</span></span>
         <span class="mod">Terapia &middot; Medicamentos</span>
       </div>
-      <div class="dx-row">
+      <a class="dx-row" href="/es/tdah/">
         <span class="code" aria-hidden="true">F90</span>
-        <span class="name">TDAH &mdash; adultos y jóvenes de 16+<span>Evaluación completa y seguimiento para la concentración y la organización. <a href="/es/tdah/">Más información&nbsp;&rarr;</a></span></span>
+        <span class="name">TDAH &mdash; adultos y jóvenes de 16+<span>Evaluación completa y seguimiento para la concentración y la organización.</span><span class="dx-more">Más información&nbsp;&rarr;</span></span>
         <span class="mod">Evaluación &middot; Medicamentos</span>
-      </div>
+      </a>
       <div class="dx-row">
         <span class="code" aria-hidden="true">F43</span>
         <span class="name">Trauma y estrés postraumático<span>Atención informada en trauma para los efectos de experiencias difíciles.</span></span>
         <span class="mod">Informado en trauma</span>
       </div>
-      <div class="dx-row">
+      <a class="dx-row" href="/es/posparto/">
         <span class="code" aria-hidden="true">F53</span>
-        <span class="name">Posparto y salud materna<span>Apoyo con el ánimo y la ansiedad antes, durante y después del embarazo. <a href="/es/posparto/">Más información&nbsp;&rarr;</a></span></span>
+        <span class="name">Posparto y salud materna<span>Apoyo con el ánimo y la ansiedad antes, durante y después del embarazo.</span><span class="dx-more">Más información&nbsp;&rarr;</span></span>
         <span class="mod">Perinatal</span>
-      </div>
+      </a>
       <div class="dx-row">
         <span class="code" aria-hidden="true">G47</span>
         <span class="name">Sueño e insomnio<span>Suele ir de la mano con la ansiedad, la depresión y el TDAH.</span></span>
