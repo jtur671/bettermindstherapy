@@ -600,6 +600,13 @@
   @media (prefers-reduced-motion:reduce){
     .modal,.fd-panel{animation:none;}
   }
+.guide-box{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid var(--rule);border-top:4px solid var(--red);border-radius:var(--radius);padding:18px 20px;margin:0 0 34px;}
+.guide-box .gb-cover{width:96px;height:124px;background:var(--ink);border-radius:4px;display:flex;flex-direction:column;justify-content:flex-end;padding:9px;color:#fff;font-family:'Zilla Slab',serif;font-weight:700;font-size:13px;line-height:1.05;box-shadow:var(--shadow-sm);}
+.guide-box .gb-cover em{font-style:normal;color:var(--red-soft);}
+.guide-box h3{font-size:1.2rem;margin:0 0 4px;}
+.guide-box p{margin:0 0 12px;font-size:0.97rem;color:var(--slate);}
+.guide-box .btn-row{display:flex;gap:10px;flex-wrap:wrap;}
+@media (max-width:520px){.guide-box{grid-template-columns:1fr}.guide-box .gb-cover{display:none}}
 </style>
 <style>
 .cond-hero{background:var(--paper);border-bottom:1px solid var(--rule);padding:clamp(40px,6vw,76px) 0 clamp(32px,5vw,56px);}
@@ -702,6 +709,8 @@
       <li><strong>Ruling out look-alikes.</strong> We look at sleep, mood, anxiety, substances and health factors that can mimic ADHD.</li>
       <li><strong>A plan together.</strong> You leave with a clear answer and next steps, whatever the result.</li>
     </ol>
+
+    <div class="guide-box" id="guide"><div class="gb-cover" aria-hidden="true">Getting ready for your <em>evaluation.</em></div><div><h3>Free checklist: get ready for your ADHD evaluation</h3><p>2 pages to fill out before your visit: what you&rsquo;re noticing, what childhood was like, what to have ready and questions to ask. Free to download, print and share.</p><div class="btn-row"><a class="btn btn-ink" href="/guides/adhd-evaluation-checklist.pdf" download>Download the checklist (PDF)</a><a class="btn btn-line" href="/guides/lista-evaluacion-tdah.pdf" download hreflang="es" lang="es">En español</a></div></div></div>
 
     <h2>Treatment options</h2>
     <p><strong>Medication management.</strong> There are stimulant and non-stimulant options. Whether a medication fits, and which kind, depends on your history and health. Controlled medications are evaluated case by case and prescribed only as federal and Florida rules allow, which can include extra requirements for telehealth prescriptions. We&rsquo;ll go over your options during the evaluation.</p>
