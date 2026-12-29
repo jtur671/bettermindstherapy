@@ -600,6 +600,13 @@
   @media (prefers-reduced-motion:reduce){
     .modal,.fd-panel{animation:none;}
   }
+.guide-box{display:grid;grid-template-columns:96px 1fr;gap:18px;align-items:center;background:#fff;border:1px solid var(--rule);border-top:4px solid var(--red);border-radius:var(--radius);padding:18px 20px;margin:0 0 34px;}
+.guide-box .gb-cover{width:96px;height:124px;background:var(--ink);border-radius:4px;display:flex;flex-direction:column;justify-content:flex-end;padding:9px;color:#fff;font-family:'Zilla Slab',serif;font-weight:700;font-size:13px;line-height:1.05;box-shadow:var(--shadow-sm);}
+.guide-box .gb-cover em{font-style:normal;color:var(--red-soft);}
+.guide-box h3{font-size:1.2rem;margin:0 0 4px;}
+.guide-box p{margin:0 0 12px;font-size:0.97rem;color:var(--slate);}
+.guide-box .btn-row{display:flex;gap:10px;flex-wrap:wrap;}
+@media (max-width:520px){.guide-box{grid-template-columns:1fr}.guide-box .gb-cover{display:none}}
 </style>
 <style>
 .cond-hero{background:var(--paper);border-bottom:1px solid var(--rule);padding:clamp(40px,6vw,76px) 0 clamp(32px,5vw,56px);}
@@ -701,6 +708,8 @@
       <li><strong>Descartar otras causas.</strong> Revisamos el sueño, el ánimo, la ansiedad, el uso de sustancias y factores de salud que pueden parecerse al TDAH.</li>
       <li><strong>Un plan juntos.</strong> Sale con una respuesta clara y los próximos pasos, sea cual sea el resultado.</li>
     </ol>
+
+    <div class="guide-box" id="guia"><div class="gb-cover" aria-hidden="true">Prepárese para su <em>evaluación.</em></div><div><h3>Lista gratis: prepárese para su evaluación de TDAH</h3><p>2 páginas para llenar antes de su visita: lo que nota ahora, cómo fue su infancia, qué tener a mano y qué preguntar. Gratis para descargar, imprimir y compartir.</p><div class="btn-row"><a class="btn btn-ink" href="/guides/lista-evaluacion-tdah.pdf" download>Descargar la lista (PDF)</a><a class="btn btn-line" href="/guides/adhd-evaluation-checklist.pdf" download hreflang="en" lang="en">In English</a></div></div></div>
 
     <h2>Opciones de tratamiento</h2>
     <p><strong>Manejo de medicamentos.</strong> Hay opciones estimulantes y no estimulantes. Si un medicamento es adecuado, y de qué tipo, depende de su historia y su salud. Los medicamentos controlados se evalúan caso por caso y se recetan solo según lo permiten las reglas federales y de Florida, que pueden incluir requisitos adicionales para recetas por telesalud. Lo hablamos durante su evaluación.</p>
